@@ -44,3 +44,20 @@ If the input contains DESeq2-normalized expression values rather than log2-trans
 ## Output
 
 Each script writes sample-level estimates with posterior summaries for the latent Y-depletion parameter and the corresponding RNA-derived LOY fraction. 
+
+## Citation
+
+If you use BaySeq-Y in your research, please cite:
+
+> Lin J-R, Zhang ZD.
+> *Bayesian estimation of mosaic loss of chromosome Y from bulk RNA sequencing data.*
+> bioRxiv, https://doi.org/10.64898/2026.05.20.726153
+
+## Contact
+
+**Zhengdong D. Zhang**  
+Department of Genetics  
+Albert Einstein College of Medicine
+
+For questions regarding BaySeq-Y, please contact:
+zhengdong.zhang@einsteinmed.edu
